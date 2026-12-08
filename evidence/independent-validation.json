@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "cases": 1536,
+  "independent_method": "Enumerate all simple paths and use path-edge containment for every subset distance; independently enumerate feasible neighborhoods and all stopping decisions",
+  "subset_tables_checked": 170496,
+  "states_checked": 7749,
+  "moves_checked": 69,
+  "scalar_and_distance_fields_checked": 251310,
+  "all_strata_and_totals_checked": true,
+  "seconds": 0.4534334169875365
+}

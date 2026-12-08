@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "hand_assertion_groups": 7,
+  "invalid_contexts_rejected": 13,
+  "planted_corruptions_rejected": [
+    "final weight",
+    "distance matrix",
+    "feasible set",
+    "stopping choice",
+    "greedy decision",
+    "aggregate",
+    "exchange added edges",
+    "exchange removal weight"
+  ],
+  "byte_identical_clean_replay": true,
+  "originals_preserved": true,
+  "seconds": 2.0211909579957137
+}

@@ -1,0 +1,13 @@
+# Scoped application checks
+
+Chrome inspected all three views at1200×900and390×844; measured overall document width equals viewport in all six checks. Desktop fan before/after graph and phone wheel/fan overlays inspected in screenshots. Phone controls were changed from cramped four-across buttons to two columns, and graph weights kept on one line; the changed phone state was inspected again.
+
+Actual controls checked: fan773, wheel965 and tiedtriangle1; all five policy selections; saved-state selection and next-state advancement; visible Play/Pause controls and pausing; one-state play disabled. Sampled Tab from case number to Load case exposes3px focus. No full keyboard journey or automatic playback-end timing claim. The added/removed edge overlays show atomic saved exchanges, not sequential feasibility claims.
+
+Atlas lower-weight filter returns the two saved advantage cases; higher filter returns0 and disables export. Native two-row CSV, exact case/seed/order/stretch/cost fields checked; show-more80, search99999empty, reset1,536 tested. One-edge wheel965state1 native JSON matches the entire saved context/result/reference distances, selection fields and all source hashes. All1,536website context/result records and24shard hashes match preserved originals. Reference distances derive from the independent simple-path enumerator used by the build.
+
+Case0 reports the custom error and recovers through tied-case example, clearing aria-invalid. Private fixture routes deliberately returned shard503, wrong checksum and index503; all recovered through their retry button. Request tickets prevent stale loads replacing a newer selection. No source/network mutation was injected into browser evaluation.
+
+First available scoped axe-core4.11check reported zero violations and24SVGcontrast incomplete nodes on the fan. Six checks on the tied case's three views at desktop/phone report zero violations: workbench12desktop/20phone contrast incompletes, phoneatlas124clipped-table incompletes; other views none. These incompletes are retained, not claimed resolved by automation. Five authored text-palette pairs measure minimum5.089:1; this is not a full non-text contrast audit. Third-party extension UI excluded from scoped header/main/footer checks.
+
+Full keyboard navigation, actual200%browserzoom, OS reduced-motion preference and spoken screen-reader testing remain unverified. Reduced-motion autoplay gating/CSS rule exists; no OS preference test claimed. No exhaustive combination or user audit claimed. Public release still requires exact successful CI commit, artifact/Git/local/hosted byte comparison, custom404, fresh hosted interaction/export and revision-bound first performance report. No deployment or performance score claimed here.

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "case": 965,
+  "method": "one-edge",
+  "stage": 1,
+  "full_saved_context_result_and_reference_distances_match": true,
+  "all_hashes_checked": true,
+  "csv_rows": 2,
+  "csv_ids": [
+    773,
+    965
+  ],
+  "files": [
+    {
+      "name": "path-exchange-965-one-edge-state-1.json",
+      "bytes": 12169,
+      "sha256": "3c4cbc8ba2c89bb0ab2149eaa146afede30faf94b8463b54afbdea9f05630cc3"
+    },
+    {
+      "name": "path-exchange-filtered.csv",
+      "bytes": 164,
+      "sha256": "0ed315212235f4ea9ff40fd5abf4593f867a29f301c85ca45eaee0761733e4da"
+    }
+  ]
+}

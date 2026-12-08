@@ -1,0 +1,31 @@
+{
+  "scope": "Authored text palette pairs; not exhaustive non-text contrast verification",
+  "pairs": [
+    {
+      "foreground": "#173447",
+      "background": "#f7f5ef",
+      "ratio": 11.900418992842166
+    },
+    {
+      "foreground": "#485e6a",
+      "background": "#f7f5ef",
+      "ratio": 6.244336063119209
+    },
+    {
+      "foreground": "#006d68",
+      "background": "#f7f5ef",
+      "ratio": 5.686506623574364
+    },
+    {
+      "foreground": "#a13d20",
+      "background": "#f7f5ef",
+      "ratio": 6.012356449228864
+    },
+    {
+      "foreground": "#596b75",
+      "background": "#f7f5ef",
+      "ratio": 5.089465595570626
+    }
+  ],
+  "minimum": 5.089465595570626
+}
