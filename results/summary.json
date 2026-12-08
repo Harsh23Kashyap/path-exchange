@@ -1,0 +1,181 @@
+{
+  "cases": 1536,
+  "paired": {
+    "greedy": {
+      "lower": 35,
+      "tie": 1501,
+      "higher": 0
+    },
+    "deletion": {
+      "lower": 35,
+      "tie": 1501,
+      "higher": 0
+    },
+    "one-edge": {
+      "lower": 2,
+      "tie": 1534,
+      "higher": 0
+    }
+  },
+  "totals": {
+    "greedy": {
+      "weight": 25341,
+      "optimal_hits": 1501,
+      "max_ratio": [
+        26,
+        17
+      ],
+      "accepted_moves": 0
+    },
+    "deletion": {
+      "weight": 25341,
+      "optimal_hits": 1501,
+      "max_ratio": [
+        26,
+        17
+      ],
+      "accepted_moves": 0
+    },
+    "one-edge": {
+      "weight": 25144,
+      "optimal_hits": 1534,
+      "max_ratio": [
+        5,
+        4
+      ],
+      "accepted_moves": 34
+    },
+    "two-edge-path": {
+      "weight": 25142,
+      "optimal_hits": 1536,
+      "max_ratio": [
+        1,
+        1
+      ],
+      "accepted_moves": 35
+    },
+    "oracle": {
+      "weight": 25142,
+      "optimal_hits": 1536,
+      "max_ratio": [
+        1,
+        1
+      ],
+      "accepted_moves": 0
+    }
+  },
+  "strata": {
+    "topology": {
+      "\"diagonal-ladder\"": {
+        "cases": 192,
+        "vs_one_edge": {
+          "lower": 0,
+          "tie": 192,
+          "higher": 0
+        }
+      },
+      "\"diamond\"": {
+        "cases": 192,
+        "vs_one_edge": {
+          "lower": 0,
+          "tie": 192,
+          "higher": 0
+        }
+      },
+      "\"fan\"": {
+        "cases": 192,
+        "vs_one_edge": {
+          "lower": 1,
+          "tie": 191,
+          "higher": 0
+        }
+      },
+      "\"ladder\"": {
+        "cases": 192,
+        "vs_one_edge": {
+          "lower": 0,
+          "tie": 192,
+          "higher": 0
+        }
+      },
+      "\"square\"": {
+        "cases": 192,
+        "vs_one_edge": {
+          "lower": 0,
+          "tie": 192,
+          "higher": 0
+        }
+      },
+      "\"tetrahedron\"": {
+        "cases": 192,
+        "vs_one_edge": {
+          "lower": 0,
+          "tie": 192,
+          "higher": 0
+        }
+      },
+      "\"triangle\"": {
+        "cases": 192,
+        "vs_one_edge": {
+          "lower": 0,
+          "tie": 192,
+          "higher": 0
+        }
+      },
+      "\"wheel\"": {
+        "cases": 192,
+        "vs_one_edge": {
+          "lower": 1,
+          "tie": 191,
+          "higher": 0
+        }
+      }
+    },
+    "stretch": {
+      "[2, 1]": {
+        "cases": 512,
+        "vs_one_edge": {
+          "lower": 2,
+          "tie": 510,
+          "higher": 0
+        }
+      },
+      "[3, 2]": {
+        "cases": 512,
+        "vs_one_edge": {
+          "lower": 0,
+          "tie": 512,
+          "higher": 0
+        }
+      },
+      "[5, 4]": {
+        "cases": 512,
+        "vs_one_edge": {
+          "lower": 0,
+          "tie": 512,
+          "higher": 0
+        }
+      }
+    },
+    "order": {
+      "\"ascending\"": {
+        "cases": 768,
+        "vs_one_edge": {
+          "lower": 2,
+          "tie": 766,
+          "higher": 0
+        }
+      },
+      "\"descending\"": {
+        "cases": 768,
+        "vs_one_edge": {
+          "lower": 0,
+          "tie": 768,
+          "higher": 0
+        }
+      }
+    }
+  },
+  "scope": "Complete authored finite domain; no natural frequency, novelty, asymptotic or CPU-speed claim",
+  "study_sha256": "0df08cb1e86ed15ca9410e8172d1d07cc4b9b5bf0ce21db4e6449b620ee79756"
+}
